@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://github.com/metawka/exDesktop/stargazers"><img src="docs/banner_ru.png" alt="Поддержать звёздочкой на GitHub" width="100%"></a>
+  <a href="https://github.com/oocount26-ux/eblaGram/stargazers"><img src="docs/banner_ru.png" alt="Поддержать звёздочкой на GitHub" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="docs/logo.png" width="120" alt="exDesktop">
+  <img src="docs/logo.png" width="120" alt="eblaGram">
 </p>
 
 <h1 align="center">exDesktop</h1>
@@ -15,13 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/metawka/exDesktop/releases/latest"><img src="https://img.shields.io/github/v/release/metawka/exDesktop?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=ee6b54" alt="Версия"></a>
-  <a href="https://github.com/metawka/exDesktop/releases"><img src="https://img.shields.io/github/downloads/metawka/exDesktop/total?label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&color=ee6b54" alt="Загрузки"></a>
+  <a href="https://github.com/oocount26-ux/eblaGram/releases/latest"><img src="https://img.shields.io/github/v/release/metawka/exDesktop?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=ee6b54" alt="Версия"></a>
+  <a href="https://github.com/oocount26-ux/eblaGram/releases"><img src="https://img.shields.io/github/downloads/metawka/exDesktop/total?label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&color=ee6b54" alt="Загрузки"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Лицензия-GPL--3.0-ee6b54" alt="Лицензия"></a>
   <br>
-  <a href="https://t.me/exDesktop"><img src="https://img.shields.io/badge/Канал-@exDesktop-2aabee?logo=telegram&logoColor=white" alt="Канал"></a>
+  <a href="https://t.me/eblagram"><img src="https://img.shields.io/badge/Канал-@exDesktop-2aabee?logo=telegram&logoColor=white" alt="Канал"></a>
   <a href="https://t.me/exDesktopChat"><img src="https://img.shields.io/badge/Чат-@exDesktopChat-2aabee?logo=telegram&logoColor=white" alt="Чат"></a>
-  <a href="https://exdesktop.xyz"><img src="https://img.shields.io/badge/Сайт-exdesktop.xyz-2aabee" alt="Сайт"></a>
+  <a href="https://eblo.do4me.art"><img src="https://img.shields.io/badge/Сайт-exdesktop.xyz-2aabee" alt="Сайт"></a>
 </p>
 
 <p align="center">
@@ -147,15 +147,15 @@
 
 | Система | Файл |
 |:--|:--|
-| Windows | установщик `exDesktop-setup-x64.*.exe` или портативная версия `exDesktop-portable-x64.*.zip` |
-| Linux (альтернативный) | `exDesktop-linux-x64.*.tar.gz`, запуск файла `exDesktop` из архива |
-| macOS (альтернативный) | `exDesktop-macos-arm64.*.dmg` или `.zip` для Apple Silicon |
+| Windows | установщик `eblagram-setup-x64.*.exe` или портативная версия `eblagram-portable-x64.*.zip` |
+| Linux (альтернативный) | `eblagram-linux-x64.*.tar.gz`, запуск файла `eblagram` из архива |
+| macOS (альтернативный) | `eblagram-macos-arm64.*.dmg` или `.zip` для Apple Silicon |
 
 ## Установка на Linux / macOS
 ```bash
-curl -fsSL https://raw.githubusercontent.com/metawka/exDesktop/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/oocount26-ux/eblagram/main/install.sh | sh
 ```
-Все файлы доступны на [странице релизов](https://github.com/metawka/exDesktop/releases/latest).
+Все файлы доступны на [странице релизов](https://github.com/oocount26-ux/eblaGram/releases/latest).
 
 
 ## Сборка из исходного кода
@@ -197,16 +197,16 @@ cmake --build build --target Telegram
 **Gentoo**
 
 ```bash
-emerge net-im/exdesktop
+emerge net-im/eblaGram
 ```
 
 **Среда Python для плагинов**
 
-Файлы среды копируются в `/usr/share/exDesktop/python/extera/` или лежат рядом с программой в `python/extera/`:
+Файлы среды копируются в `/usr/share/eblaGram/python/extera/` или лежат рядом с программой в `python/eblaGram/`:
 
 ```bash
-sudo mkdir -p /usr/share/exDesktop/python/extera
-sudo cp -r Telegram/SourceFiles/extera/python/* /usr/share/exDesktop/python/extera/
+sudo mkdir -p /usr/share/exDesktop/python/eblaGram
+sudo cp -r Telegram/SourceFiles/eblaGram/python/* /usr/share/exDesktop/python/eblaGram/
 ```
 
 </details>
