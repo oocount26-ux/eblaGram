@@ -6,22 +6,22 @@
   <img src="docs/logo.png" width="120" alt="eblaGram">
 </p>
 
-<h1 align="center">exDesktop</h1>
+<h1 align="center">eblaGram</h1>
 
 <p align="center">
   Модифицированный кросс-платформенный клиент для Windows, Linux и macOS на основе исходного кода
   <a href="https://github.com/telegramdesktop/tdesktop">Telegram Desktop</a>.<br>
-  Material Design Expressive, глубокая кастомизация, функции приватности, настройки визуала, режим стримера, функционал exteraGram, AyuGram и других клиентов сообщества, адаптированный под Desktop.
+  Material Design Expressive, глубокая кастомизация, функции приватности, настройки визуала, режим стримера, функционал eblaGram, AyuGram и других клиентов сообщества, адаптированный под Desktop.
 </p>
 
 <p align="center">
-  <a href="https://github.com/oocount26-ux/eblaGram/releases/latest"><img src="https://img.shields.io/github/v/release/metawka/exDesktop?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=ee6b54" alt="Версия"></a>
-  <a href="https://github.com/oocount26-ux/eblaGram/releases"><img src="https://img.shields.io/github/downloads/metawka/exDesktop/total?label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&color=ee6b54" alt="Загрузки"></a>
+  <a href="https://github.com/oocount26-ux/eblaGram/releases/latest"><img src="https://img.shields.io/github/v/release/metawka/eblaGram?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=ee6b54" alt="Версия"></a>
+  <a href="https://github.com/oocount26-ux/eblaGram/releases"><img src="https://img.shields.io/github/downloads/metawka/eblaGram/total?label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&color=ee6b54" alt="Загрузки"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Лицензия-GPL--3.0-ee6b54" alt="Лицензия"></a>
   <br>
-  <a href="https://t.me/eblagram"><img src="https://img.shields.io/badge/Канал-@exDesktop-2aabee?logo=telegram&logoColor=white" alt="Канал"></a>
-  <a href="https://t.me/exDesktopChat"><img src="https://img.shields.io/badge/Чат-@exDesktopChat-2aabee?logo=telegram&logoColor=white" alt="Чат"></a>
-  <a href="https://eblo.do4me.art"><img src="https://img.shields.io/badge/Сайт-exdesktop.xyz-2aabee" alt="Сайт"></a>
+  <a href="https://t.me/eblagram"><img src="https://img.shields.io/badge/Канал-@eblaGram-2aabee?logo=telegram&logoColor=white" alt="Канал"></a>
+  <a href="https://t.me/eblaGramChat"><img src="https://img.shields.io/badge/Чат-@eblaGramChat-2aabee?logo=telegram&logoColor=white" alt="Чат"></a>
+  <a href="https://eblo.do4me.art"><img src="https://img.shields.io/badge/Сайт-eblaGram.xyz-2aabee" alt="Сайт"></a>
 </p>
 
 <p align="center">
@@ -30,25 +30,25 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/main.webp" alt="exDesktop" width="100%">
+  <img src="docs/screenshots/main.webp" alt="eblaGram" width="100%">
 </p>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/screen-1.webp" alt="exDesktop"></td>
-    <td width="50%"><img src="docs/screenshots/screen-2.webp" alt="exDesktop"></td>
+    <td width="50%"><img src="docs/screenshots/screen-1.webp" alt="eblaGram"></td>
+    <td width="50%"><img src="docs/screenshots/screen-2.webp" alt="eblaGram"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/screen-3.webp" alt="exDesktop"></td>
-    <td width="50%"><img src="docs/screenshots/screen-4.webp" alt="exDesktop"></td>
+    <td width="50%"><img src="docs/screenshots/screen-3.webp" alt="eblaGram"></td>
+    <td width="50%"><img src="docs/screenshots/screen-4.webp" alt="eblaGram"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/screen-5.webp" alt="exDesktop"></td>
-    <td width="50%"><img src="docs/screenshots/screen-6.webp" alt="exDesktop"></td>
+    <td width="50%"><img src="docs/screenshots/screen-5.webp" alt="eblaGram"></td>
+    <td width="50%"><img src="docs/screenshots/screen-6.webp" alt="eblaGram"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/screen-7.webp" alt="exDesktop"></td>
-    <td width="50%"><img src="docs/screenshots/screen-8.webp" alt="exDesktop"></td>
+    <td width="50%"><img src="docs/screenshots/screen-7.webp" alt="eblaGram"></td>
+    <td width="50%"><img src="docs/screenshots/screen-8.webp" alt="eblaGram"></td>
   </tr>
 </table>
 
@@ -93,7 +93,7 @@
         <li>Подсчет символов</li>
         <li>Inline предпросмотр .txt / .md и файлов кода</li>
         <li>Избранные эмодзи в списке</li>
-        <li>Локальные премиум-эмодзи и функционал Telegram Premium (совместимые с exteraGram, AyuGram, exteraless и иными форками)</li>
+        <li>Локальные премиум-эмодзи и функционал Telegram Premium (совместимые с eblaGram, AyuGram, exteraless и иными форками)</li>
         <li>Создание кружков из видео</li>
         <li>Изменение размера кружков и стикеров</li>
       </ul>
@@ -143,7 +143,7 @@
   </tr>
 </table>
 
-## Установить exDesktop
+## Установить eblaGram
 
 | Система | Файл |
 |:--|:--|
@@ -205,8 +205,8 @@ emerge net-im/eblaGram
 Файлы среды копируются в `/usr/share/eblaGram/python/extera/` или лежат рядом с программой в `python/eblaGram/`:
 
 ```bash
-sudo mkdir -p /usr/share/exDesktop/python/eblaGram
-sudo cp -r Telegram/SourceFiles/eblaGram/python/* /usr/share/exDesktop/python/eblaGram/
+sudo mkdir -p /usr/share/eblaGram/python/eblaGram
+sudo cp -r Telegram/SourceFiles/eblaGram/python/* /usr/share/eblaGram/python/eblaGram/
 ```
 
 </details>
@@ -238,7 +238,7 @@ cmake --build out --config Release --target Telegram
 |  |  |
 |:--|:--|
 | [Telegram Desktop](https://github.com/telegramdesktop/tdesktop) | Исходный код клиента |
-| [exteraGram](https://github.com/exteraSquad/exteraGram) | Функции и формат плагинов |
+| [eblaGram](https://github.com/exteraSquad/eblaGram) | Функции и формат плагинов |
 | [AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop) | Примеры реализации для компьютера |
 | [tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy) | Встроенный WebSocket-прокси, лицензия MIT |
 | [Kangel Plugins Manager](https://git.kangel.xyz/KangelPlugins/PluginManager) | Принцип проверки плагинов и векторная модель PluginGuard |
@@ -248,8 +248,8 @@ cmake --build out --config Release --target Telegram
 
 - [Telegram Desktop](https://github.com/telegramdesktop/tdesktop): client sources, GPL-3.0 with an OpenSSL linking exception
 - desktop-app libraries: [lib_base](https://github.com/desktop-app/lib_base), [lib_rpl](https://github.com/desktop-app/lib_rpl), [lib_crl](https://github.com/desktop-app/lib_crl), [lib_storage](https://github.com/desktop-app/lib_storage), [lib_tl](https://github.com/desktop-app/lib_tl), [lib_lottie](https://github.com/desktop-app/lib_lottie), [lib_spellcheck](https://github.com/desktop-app/lib_spellcheck), [lib_qr](https://github.com/desktop-app/lib_qr), [lib_webrtc](https://github.com/desktop-app/lib_webrtc), [lib_webview](https://github.com/desktop-app/lib_webview), [lib_translate](https://github.com/desktop-app/lib_translate), [cmake_helpers](https://github.com/desktop-app/cmake_helpers): GPL-3.0 with an OpenSSL linking exception
-- [lib_ui](https://github.com/metawka/lib_ui): fork with exDesktop changes, GPL-3.0 with an OpenSSL linking exception
-- [codegen](https://github.com/metawka/codegen): fork with exDesktop changes, GPL-3.0 with an OpenSSL linking exception
+- [lib_ui](https://github.com/metawka/lib_ui): fork with eblaGram changes, GPL-3.0 with an OpenSSL linking exception
+- [codegen](https://github.com/metawka/codegen): fork with eblaGram changes, GPL-3.0 with an OpenSSL linking exception
 - [Qt 6](https://github.com/qt/qtbase): LGPL-3.0 or GPL-3.0
 - [OpenSSL 3](https://github.com/openssl/openssl): Apache-2.0
 - [WebRTC (tg_owt)](https://github.com/desktop-app/tg_owt): BSD-3-Clause
@@ -304,7 +304,7 @@ cmake --build out --config Release --target Telegram
 - [h2](https://github.com/python-hyper/h2): MIT
 - [httpx](https://github.com/encode/httpx): BSD-3-Clause
 - [certifi](https://github.com/certifi/python-certifi): MPL-2.0
-- [exteraGram](https://github.com/exteraSquad/exteraGram): GPL-2.0
+- [eblaGram](https://github.com/exteraSquad/eblaGram): GPL-2.0
 - [AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop): GPL-3.0
 
 </details>
