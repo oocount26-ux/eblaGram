@@ -19,9 +19,9 @@
   <a href="https://github.com/oocount26-ux/eblaGram/releases"><img src="https://img.shields.io/github/downloads/metawka/eblaGram/total?label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&color=ee6b54" alt="Загрузки"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Лицензия-GPL--3.0-ee6b54" alt="Лицензия"></a>
   <br>
-  <a href="https://t.me/eblagram"><img src="https://img.shields.io/badge/Канал-@eblaGram-2aabee?logo=telegram&logoColor=white" alt="Канал"></a>
+  <a href="https://t.me/eblagram_tg"><img src="https://img.shields.io/badge/Канал-@eblaGram_tg-2aabee?logo=telegram&logoColor=white" alt="Канал"></a>
   <a href="https://t.me/eblaGramChat"><img src="https://img.shields.io/badge/Чат-@eblaGramChat-2aabee?logo=telegram&logoColor=white" alt="Чат"></a>
-  <a href="https://eblo.do4me.art"><img src="https://img.shields.io/badge/Сайт-eblaGram.xyz-2aabee" alt="Сайт"></a>
+  <a href="https://eblagram.do4me.art"><img src="https://img.shields.io/badge/Сайт-eeblagram.do4me.art-2aabee" alt="Сайт"></a>
 </p>
 
 <p align="center">
